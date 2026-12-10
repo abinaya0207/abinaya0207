@@ -97,17 +97,7 @@ AI-powered career development platform that analyzes resumes against job descrip
 
 ---
 
-## GitHub Statistics
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=abinaya0207&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abinaya0207&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
-</p>
-
----
 
 ## Connect With Me
 
