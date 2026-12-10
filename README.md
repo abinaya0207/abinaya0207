@@ -1,16 +1,124 @@
-## Hi there 👋
 
-<!--
-**abinaya0207/abinaya0207** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Abinaya M</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+Aspiring Software Engineer | Full-Stack Development | AI
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+Computer Science and Engineering Undergraduate<br>
+SRM Institute of Science and Technology, Chennai, India
+</p>
+
+---
+
+## About Me
+
+I am a Computer Science and Engineering undergraduate passionate about building scalable software applications and solving real-world problems through technology.
+
+- Pursuing B.Tech in Computer Science and Engineering (2024–2028).
+- Interested in Full-Stack Development, Artificial Intelligence and Software Engineering.
+- Strengthening my Data Structures and Algorithms skills using Java.
+- Building practical applications with modern technologies.
+- Open to software engineering internships and learning opportunities.
+
+---
+
+## Technical Skills
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js" />
+</p>
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=flask" />
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" />
+</p>
+
+### Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
+</p>
+
+---
+
+## Featured Projects
+
+### CampusGPT
+
+AI-powered student assistance platform designed to enhance academic productivity through intelligent learning tools.
+
+- RAG-based PDF analysis
+- Personalized study assistance
+- Secure user authentication
+- Cloud integration
+- Administrative analytics
+
+[View Repository](https://github.com/abinaya0207/CampusGPT)
+
+### SkillBridge AI
+
+AI-powered career development platform that analyzes resumes against job descriptions and provides personalized career guidance.
+
+- Resume and job description analysis
+- Skill gap identification
+- Personalized learning roadmaps
+- Project recommendations
+- Interview preparation
+
+[View Repository](https://github.com/abinaya0207/SkillBridge-AI)
+
+---
+
+## Currently Learning
+
+- Data Structures and Algorithms
+- Advanced Java
+- Full-Stack Development
+- REST API Development
+- Software System Design
+- Cloud Deployment
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=abinaya0207&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abinaya0207&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
+</p>
+
+---
+
+## Connect With Me
+
+<p>
+<a href="https://github.com/abinaya0207">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+---
+
+<p align="center">
+Building. Learning. Improving.
+</p>
