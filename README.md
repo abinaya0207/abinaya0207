@@ -58,19 +58,47 @@ I am a Computer Science and Engineering undergraduate passionate about building 
 
 ---
 
+
 ## Featured Projects
 
-### CampusGPT
+### CampusGPT — AI-Powered Student Assistant
 
-AI-powered student assistance platform designed to enhance academic productivity through intelligent learning tools.
+An AI-powered student assistance platform designed to enhance academic productivity through intelligent learning tools.
 
+**Key Features**
 - RAG-based PDF analysis
 - Personalized study assistance
 - Secure user authentication
 - Cloud integration
 - Administrative analytics
 
-[View Repository](https://github.com/abinaya0207/CampusGPT)
+<a href="https://github.com/abinaya0207/CampusGPT">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://campusgpt-zk1w.onrender.com">
+<img src="https://img.shields.io/badge/Live_Demo-238636?style=for-the-badge&logo=render&logoColor=white" />
+</a>
+
+### SkillBridge AI — Intelligent Career Development Platform
+
+An AI-powered career development platform that analyzes resumes against job descriptions and provides personalized career guidance.
+
+**Key Features**
+- Resume and job description analysis
+- Skill gap identification
+- Personalized learning roadmaps
+- Project recommendations
+- Interview preparation
+
+<a href="https://github.com/abinaya0207/SkillBridge-AI">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://skillbridge-ai-85ll.onrender.com">
+<img src="https://img.shields.io/badge/Live_Demo-238636?style=for-the-badge&logo=render&logoColor=white" />
+</a>
+
+---
+
 
 ### SkillBridge AI
 
