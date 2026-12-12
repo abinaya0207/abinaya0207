@@ -93,41 +93,4 @@ I am a Computer Science and Engineering undergraduate passionate about building 
   Building. Learning. Improving.
 </p>
 
-## Currently Learning
-
-- Data Structures and Algorithms
-- Advanced Java
-- Full-Stack Development
-- REST API Development
-- Software System Design
-- Cloud Deployment
-
----
-
-
-
-
-## Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/abinayamohan02/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="https://leetcode.com/u/abinaya_0207/">
-<img src="https://img.shields.io/badge/LeetCode-282828?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
-</a>
-
-<a href="https://github.com/abinaya0207">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-</p>
-
----
-
-<p align="center">
-Building. Learning. Improving.
-</p>
 
