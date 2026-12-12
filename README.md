@@ -73,60 +73,25 @@ I am a Computer Science and Engineering undergraduate passionate about building 
 
 
 
-## Featured Projects
+## Connect With Me
 
-### CampusGPT — AI-Powered Student Assistant
-
-An AI-powered student assistance platform designed to enhance academic productivity through intelligent learning tools.
-
-**Key Features**
-- RAG-based PDF analysis
-- Personalized study assistance
-- Secure user authentication
-- Cloud integration
-- Administrative analytics
-
-<a href="https://github.com/abinaya0207/CampusGPT">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://campusgpt-zk1w.onrender.com">
-<img src="https://img.shields.io/badge/Live_Demo-238636?style=for-the-badge&logo=render&logoColor=white" />
-</a>
-
-### SkillBridge AI — Intelligent Career Development Platform
-
-An AI-powered career development platform that analyzes resumes against job descriptions and provides personalized career guidance.
-
-**Key Features**
-- Resume and job description analysis
-- Skill gap identification
-- Personalized learning roadmaps
-- Project recommendations
-- Interview preparation
-
-<a href="https://github.com/abinaya0207/SkillBridge-AI">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://skillbridge-ai-85ll.onrender.com">
-<img src="https://img.shields.io/badge/Live_Demo-238636?style=for-the-badge&logo=render&logoColor=white" />
-</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/abinayamohan02/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/abinaya_0207/">
+    <img src="https://img.shields.io/badge/LEETCODE-282828?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+  </a>
+  <a href="mailto:abinayamohan0207@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-
-### SkillBridge AI
-
-AI-powered career development platform that analyzes resumes against job descriptions and provides personalized career guidance.
-
-- Resume and job description analysis
-- Skill gap identification
-- Personalized learning roadmaps
-- Project recommendations
-- Interview preparation
-
-[View Repository](https://github.com/abinaya0207/SkillBridge-AI)
-
----
+<p align="center">
+  Building. Learning. Improving.
+</p>
 
 ## Currently Learning
 
